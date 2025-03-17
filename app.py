@@ -56,7 +56,7 @@ def query_pdf(file, user_query, openai_api_key):
     vector_store = FAISS.from_documents(documents, embeddings)
 
     # Create a RetrievalQA chain for querying the document
-    llm = ChatOpenAI(model="gpt-4")  # Using GPT-4 as the LLM
+    llm = ChatOpenAI(model="gpt-4o")  # Using GPT-4 as the LLM
     qa_chain = RetrievalQA.from_chain_type(
         llm=llm,
         chain_type="stuff",
